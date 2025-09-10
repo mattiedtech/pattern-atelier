@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/pattern-atelier/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vite + TypeScript</title>
+    <script type="module" crossorigin src="/pattern-atelier/assets/index-B1DPdrEW.js"></script>
+    <link rel="stylesheet" crossorigin href="/pattern-atelier/assets/index-kLiYKUxl.css">
+  </head>
+  <body>
+    <div id="app">
+      <main class="app">
+        <form id="controls" autocomplete="off">
+          <h1>Pattern Atelier</h1>
+          <!-- inputs -->
+           <label>
+            Shape
+            <select id="shape">
+              <option value="circle">Circle</option>
+              <option value="square">Square</option>
+              <option value="diamond">Diamond</option>
+            </select>
+           </label>
+           <label>
+            Rows
+            <input id="rows" type="range" min="2" max="20" value="8" />
+           </label>
+           <label>
+            Cols
+            <input id="cols" type="range" min="2" max="30" value="12" />
+           </label>
+           <label>
+            Size (px)
+            <input id="size" type="range" min="6" max="60" value="18" />
+           </label>
+           <label>
+            Spacing (px)
+            <input id="spacing" type="range" min="0" max="40" value="12" />
+           </label>
+           <label>
+            Rotation variance (&deg;)
+            <input id="rotationVariance" type="range" min="0" max="45" value="10" />
+           </label>
+
+          <label>
+            Theme
+            <select id="theme">
+              <option value="ink">Ink</option>
+              <option value="midnight">Midnight</option>
+              <option value="forest">Forest</option>
+              <option value="rose">Rose</option>
+            </select>
+          </label>
+
+          <label>
+            Preset
+            <select id="preset">
+              <option value="none">- choose -</option>
+              <option value="aurora">Aurora</option>
+              <option value="mythic">Mythic</option>
+              <option value="rosewood">Rosewood</option>
+            </select>
+          </label>
+
+          <button id="download" type="button">Download SVG</button>
+        </form>
+
+        <div id="preview" aria-live="polite" role="img">
+          (Preview Area)
+        </div>
+
+        <div id="status" class="status" aria-live="polite"></div>
+      </main>
+    </div>
+  </body>
+</html>
